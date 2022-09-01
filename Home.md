@@ -11,10 +11,10 @@ We intend to meet the client to better understand and identify their specific re
 From there, we will begin to design the webpage keeping their requirements in mind, followed by the implementation and deployment.
 
 # Team Member Roles
-Li Hao - QA ENGINEER/BACK-END DEVELOPER
-Mikhail - FRONT-END DEVELOPER/ UI/UX DESIGNER
-Shahzad - FULL STACK DEVELOPER/TECH LEAD
-Yap Ping - TEAM LEAD/BACK-END DEVELOPER
+* Li Hao - QA ENGINEER/BACK-END DEVELOPER
+* Mikhail - FRONT-END DEVELOPER/ UI/UX DESIGNER
+* Shahzad - FULL STACK DEVELOPER/TECH LEAD
+* Yap Ping - TEAM LEAD/BACK-END DEVELOPER
 
 
 
