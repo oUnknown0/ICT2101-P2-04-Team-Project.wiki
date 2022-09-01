@@ -7,8 +7,19 @@ They are looking for tools that can ease their workload management as work-life 
 Our team intends to design and implement a workload management system on the Web for the company. 
 This management system aims to help provide an informative way to have an overview of the company’s manpower strength at any time. 
 It is also intended to provide the company with an easy access to informative availabilities of employees and engagement.
-We intend to meet the client to better understand and identify their specific requirements about the workload management system.
-From there, we will begin to design the webpage keeping their requirements in mind, followed by the implementation and deployment.
+
+The system is indented to provide an interactive and visual way for the employee to see their job
+assignments, working hours engaged/assigned, and for employees to inform the system of their
+availabilities. Employees should be able to indicate to the company any assigned jobs they cannot fulfil
+ahead of time. To assist with the workload planning, employees should be able to indicate their
+availabilities up to one month earlier.
+
+The administrative staff will be able to visualize the manpower availability
+at any time up to one month earlier. Hence, the system is intended to provide an interactive and visual
+way for the administrative staff to visualize manpower availabilities, job assignments, and allocate
+jobs. Individual employee workload and availabilities will be able to be visualized at a glance.
+We intend to meet the client regularly to discuss the requirements of the project so as to stay on track.
+
 
 # Team Member Roles
 * Li Hao - QA ENGINEER/BACK-END DEVELOPER
